@@ -830,6 +830,11 @@
         window.scrollTo({ top: 0, behavior: "smooth" });
       }
 
+      function renderInlineBold(text) {
+        const esc = String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+        return esc.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+      }
+
       function toast(msg) {
         const el = $("toast");
         el.textContent = msg;
@@ -953,7 +958,7 @@
         $("anx-bar").style.width = `${Math.round((res.anx / 30) * 100)}%`;
         $("avd-bar").style.width = `${Math.round((res.avd / 30) * 100)}%`;
         $("type-desc").textContent = t.desc;
-        $("type-tip").textContent = t.tip;
+        $("type-tip").innerHTML = renderInlineBold(t.tip);
 
         // Comm bars
         const entries = Object.keys(res.comm).map((k) => ({ key: k, score: res.comm[k] }));
