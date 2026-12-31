@@ -6,13 +6,13 @@
   <title>애착유형 3분 자가진단 — 나의 관계 패턴과 대화 습관 찾기</title>
   <meta name="description" content="비의료 자기이해 체크리스트 · 20문항 3분 완료" />
   <meta name="theme-color" content="#F6F0E8" />
-  <link rel="canonical" href="https://sorrypretty-netizen.github.io/attachment-style-test/" />
+  <link rel="canonical" href="https://sorrypretty-netizen.github.io/-/" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ko_KR" />
   <meta property="og:site_name" content="애착유형 3분 자가진단" />
   <meta property="og:title" content="애착유형 3분 자가진단 — 나의 관계 패턴과 대화 습관 찾기" />
   <meta property="og:description" content="비의료 자기이해 체크리스트 · 20문항 3분 완료" />
-  <meta property="og:url" content="https://sorrypretty-netizen.github.io/attachment-style-test/" />
+  <meta property="og:url" content="https://sorrypretty-netizen.github.io/-/" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="애착유형 3분 자가진단 — 나의 관계 패턴과 대화 습관 찾기" />
   <meta name="twitter:description" content="비의료 자기이해 체크리스트 · 20문항 3분 완료" />
@@ -807,14 +807,16 @@
         }
       };
 
-      const KEY_NAME = "attach_v1_name";
-      const KEY_LAST = "attach_v1_last";
+      const KEY_NAME = "attach_v1_name";      const KEY_LAST = "attach_v1_last";
       const KEY_HISTORY = "attach_v1_history";
 
       let answers = new Array(QUESTIONS.length).fill(0);
       let idx = 0;
 
       const $ = (id) => document.getElementById(id);
+      const PAGE_URL = (location.protocol === "http:" || location.protocol === "https:")
+        ? location.origin + location.pathname
+        : "";
       const screens = {
         intro: $("screen-intro"),
         quiz: $("screen-quiz"),
@@ -1016,7 +1018,7 @@
           `• 먼저 챙길 대화 습관: ${top.name} (${entries[0].score}/10)`,
           `• 바꿔 말하기: ${top.say}`,
           `※ 의료 진단이 아닌 자기이해 참고용 체크리스트입니다.`,
-          `• 무료 검사: https://sorrypretty-netizen.github.io/attachment-style-test/`
+          ...(PAGE_URL ? [`• 무료 검사: ${PAGE_URL}`] : [])
         ].join("\n");
       }
 
@@ -1097,9 +1099,11 @@
         ctx.fillStyle = "#6A5F55";
         ctx.font = "500 24px Pretendard, sans-serif";
         ctx.fillText(`검사일 ${res.date} · 자기이해 참고용 체크리스트`, 540, 1118);
-        ctx.fillStyle = "#C85A3F";
-        ctx.font = "700 22px Pretendard, sans-serif";
-        ctx.fillText("무료 검사 · sorrypretty-netizen.github.io/attachment-style-test", 540, 1176);
+        if (PAGE_URL) {
+          ctx.fillStyle = "#C85A3F";
+          ctx.font = "700 22px Pretendard, sans-serif";
+          ctx.fillText(`무료 검사 · ${PAGE_URL.replace(/^https?:\/\//, "")}`, 540, 1176);
+        }
 
         canvas.toBlob((blob) => {
           if (!blob) return;
