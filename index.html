@@ -1,0 +1,1179 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>애착유형 3분 자가진단 — 나의 관계 패턴과 대화 습관 찾기</title>
+  <meta name="description" content="비의료 자기이해 체크리스트 · 20문항 3분 완료" />
+  <meta name="theme-color" content="#F6F0E8" />
+  <link rel="canonical" href="https://sorrypretty-netizen.github.io/attachment-style-test/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:site_name" content="애착유형 3분 자가진단" />
+  <meta property="og:title" content="애착유형 3분 자가진단 — 나의 관계 패턴과 대화 습관 찾기" />
+  <meta property="og:description" content="비의료 자기이해 체크리스트 · 20문항 3분 완료" />
+  <meta property="og:url" content="https://sorrypretty-netizen.github.io/attachment-style-test/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="애착유형 3분 자가진단 — 나의 관계 패턴과 대화 습관 찾기" />
+  <meta name="twitter:description" content="비의료 자기이해 체크리스트 · 20문항 3분 완료" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;600;700&amp;display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />
+  <style>
+    /*
+     * 3 possible physical objects:
+     * 1) Warm sunlit ceramic tea table with two cups & linen coasters (warm sand, terracotta, sage)
+     * 2) Sea-glass compass on calm slate water (mist teal, pewter, sand)
+     * 3) Midnight brass observatory plotting two stars (deep indigo, antique gold)
+     * Chosen: #1 Warm ceramic tea table & two-cup relation compass.
+     * Ground: warm linen-sand (#F6F0E8 light / #1A1715 dark). Everything sits directly on the surface
+     * with tactile 44px+ buttons, generous breathing room for 40+ eyes, Hahmlet display + Pretendard body.
+     */
+    :root {
+      --bg: #F6F0E8;
+      --surface: #FFFDF9;
+      --surface-soft: #EFE7DC;
+      --ink: #241F1A;
+      --muted: #6A5F55;
+      --line: #E2D7C8;
+      --accent: #C85A3F;
+      --accent-ink: #FFFDF9;
+      --sage: #3F7366;
+      --amber: #B8791E;
+      --plum: #6C4E6F;
+      --rust: #B5473A;
+      --shadow: 0 10px 30px rgba(36, 31, 26, 0.06);
+      --radius: 22px;
+      --radius-sm: 14px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1A1715;
+        --surface: #25211E;
+        --surface-soft: #302A26;
+        --ink: #F5EFE7;
+        --muted: #B6A99B;
+        --line: #3C3530;
+        --accent: #E07A5F;
+        --accent-ink: #1A1715;
+        --sage: #73B2A1;
+        --amber: #E5B05A;
+        --plum: #B896BC;
+        --rust: #E07468;
+        --shadow: 0 14px 36px rgba(0, 0, 0, 0.32);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+      min-height: 100%;
+    }
+
+    body {
+      padding: max(18px, env(safe-area-inset-top)) 16px calc(36px + env(safe-area-inset-bottom));
+    }
+
+    .app {
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    h1, h2, h3, .display {
+      font-family: Hahmlet, Pretendard, serif;
+      letter-spacing: -0.02em;
+      margin: 0;
+    }
+
+    .screen {
+      display: none;
+      animation: fadeIn 220ms ease;
+    }
+    .screen.active {
+      display: block;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .stack > * + * { margin-top: 16px; }
+    .stack-sm > * + * { margin-top: 10px; }
+
+    .hero-art {
+      display: flex;
+      justify-content: center;
+      padding: 8px 0 6px;
+    }
+    .hero-art svg {
+      width: 100%;
+      max-width: 240px;
+      height: auto;
+    }
+
+    .hero-title {
+      font-size: clamp(26px, 6vw, 34px);
+      line-height: 1.28;
+      text-align: center;
+      font-weight: 700;
+    }
+    .hero-sub {
+      color: var(--muted);
+      text-align: center;
+      font-size: 16px;
+      margin: 0;
+    }
+
+    .hook-box {
+      background: var(--surface-soft);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+    }
+    .hook-title {
+      font-size: 15px;
+      font-weight: 700;
+      margin: 0 0 8px;
+      color: var(--ink);
+    }
+    .hook-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 6px;
+      font-size: 15px;
+      color: var(--muted);
+    }
+    .hook-list b { color: var(--ink); }
+
+    .input-row {
+      display: grid;
+      gap: 8px;
+    }
+    .input-row label {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .text-input {
+      width: 100%;
+      min-height: 48px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      font: inherit;
+      padding: 12px 14px;
+      outline: none;
+    }
+    .text-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      min-height: 52px;
+      border-radius: 16px;
+      border: 1px solid transparent;
+      font: inherit;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 110ms ease, opacity 110ms ease, background 150ms ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+    .btn-secondary {
+      background: var(--surface-soft);
+      color: var(--ink);
+      border-color: var(--line);
+    }
+    .btn-ghost {
+      background: transparent;
+      color: var(--muted);
+      border-color: var(--line);
+    }
+    .btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .disclaimer {
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    /* Quiz screen */
+    .quiz-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .part-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .progress-text {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .progress-track {
+      height: 8px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: var(--accent);
+      transition: width 220ms ease;
+    }
+
+    .q-number {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .q-text {
+      font-family: Hahmlet, Pretendard, serif;
+      font-size: clamp(20px, 4.8vw, 24px);
+      line-height: 1.45;
+      font-weight: 600;
+      margin: 0 0 22px;
+      min-height: 70px;
+    }
+    .options {
+      display: grid;
+      gap: 10px;
+    }
+    .opt-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      min-height: 54px;
+      padding: 12px 16px;
+      border-radius: 15px;
+      border: 1.5px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      font: inherit;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 90ms ease, border-color 140ms ease, background 140ms ease;
+      text-align: left;
+    }
+    .opt-btn:active { transform: scale(0.985); }
+    .opt-btn.selected {
+      border-color: var(--accent);
+      background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+    }
+    .opt-score {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--surface-soft);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+    .opt-btn.selected .opt-score {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    /* Result screen */
+    .result-head {
+      text-align: center;
+      padding: 26px 20px;
+    }
+    .type-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+      color: #FFFDF9;
+      margin-bottom: 12px;
+    }
+    .result-type {
+      font-size: clamp(28px, 6.5vw, 38px);
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+    .result-oneliner {
+      font-size: 17px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 680px) {
+      .grid-2 {
+        grid-template-columns: 1fr 1fr;
+      }
+      .card { padding: 28px 26px; }
+    }
+
+    .section-title {
+      font-size: 19px;
+      font-weight: 700;
+      margin: 0 0 12px;
+    }
+
+    .quadrant-wrap {
+      display: flex;
+      justify-content: center;
+    }
+    .quadrant-wrap svg {
+      width: 100%;
+      max-width: 300px;
+      height: auto;
+    }
+
+    .bar-row {
+      display: grid;
+      gap: 6px;
+    }
+    .bar-label {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 15px;
+      font-weight: 600;
+    }
+    .bar-label span:last-child {
+      font-variant-numeric: tabular-nums;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .bar-track {
+      height: 12px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 380ms ease;
+    }
+
+    .script-box {
+      background: var(--surface-soft);
+      border-radius: var(--radius-sm);
+      padding: 15px 16px;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    .script-box .say {
+      color: var(--ink);
+      font-weight: 700;
+      margin: 6px 0 0;
+    }
+    .script-box .avoid {
+      color: var(--muted);
+      margin: 0;
+      font-size: 14px;
+    }
+
+    .history-list {
+      display: grid;
+      gap: 8px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .history-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--surface-soft);
+      font-size: 14px;
+    }
+    .history-item strong { color: var(--ink); }
+    .history-item span { color: var(--muted); font-variant-numeric: tabular-nums; }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(22px + env(safe-area-inset-bottom));
+      transform: translateX(-50%) translateY(16px);
+      background: var(--ink);
+      color: var(--bg);
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 180ms ease, transform 180ms ease;
+      z-index: 20;
+      white-space: nowrap;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .tiny-link {
+      color: var(--muted);
+      font-size: 14px;
+      text-decoration: underline;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+      font-family: inherit;
+    }
+
+    /* Conversion box (workbook CTA) */
+    .cta-box {
+      border: 2px solid var(--accent);
+    }
+    .cta-kicker {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+      margin: 0;
+    }
+    .cta-title {
+      font-family: Hahmlet, Pretendard, serif;
+      font-size: clamp(20px, 5vw, 24px);
+      line-height: 1.35;
+      font-weight: 700;
+      margin: 0;
+    }
+    .cta-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 6px;
+      font-size: 15px;
+      color: var(--muted);
+    }
+    .cta-list li::before {
+      content: "✓ ";
+      color: var(--sage);
+      font-weight: 700;
+    }
+    .cta-note {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+      line-height: 1.5;
+    }
+    .cta-box .btn {
+      white-space: normal;
+      line-height: 1.3;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="app">
+    <!-- INTRO -->
+    <section id="screen-intro" class="screen active stack">
+      <div class="card stack">
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 240 120" fill="none">
+            <ellipse cx="120" cy="96" rx="92" ry="16" fill="#E6DAC9" opacity="0.7" />
+            <circle cx="88" cy="58" r="28" fill="#C85A3F" opacity="0.92" />
+            <circle cx="152" cy="58" r="28" fill="#3F7366" opacity="0.92" />
+            <path d="M120 35C110 47 110 69 120 81C130 69 130 47 120 35Z" fill="#FFFDF9" opacity="0.88" />
+            <path d="M56 58C56 44 64 33 77 30" stroke="#FFFDF9" stroke-width="4" stroke-linecap="round" opacity="0.45" />
+            <path d="M184 58C184 72 176 83 163 86" stroke="#FFFDF9" stroke-width="4" stroke-linecap="round" opacity="0.45" />
+          </svg>
+        </div>
+
+        <h1 class="hero-title">내 애착유형 &amp;<br>대화 습관 3분 자가진단</h1>
+        <p class="hero-sub">가까워질수록 내 마음이 어디로 향하는지, 다툴 때 어떤 말이 먼저 나오는지 가볍게 살펴봐요.</p>
+
+        <div class="hook-box">
+          <p class="hook-title">잠깐, 연락이 3시간 안 될 때 내 첫 생각은?</p>
+          <ul class="hook-list">
+            <li><b>안정형</b> · “바쁘거나 자고 있겠지. 나중에 연락 오겠지.”</li>
+            <li><b>불안·몰입형</b> · “내가 뭘 잘못했나? 마음이 식었나?”</li>
+            <li><b>거부회피형</b> · “오히려 조용해서 편하네. 나 좀 쉬어야지.”</li>
+            <li><b>공포회피형</b> · “너무 보고 싶은데, 막상 다가오면 숨 막혀.”</li>
+          </ul>
+        </div>
+
+        <div class="input-row">
+          <label for="user-name">이름 또는 별명 (선택 · 결과 카드에 표시)</label>
+          <input id="user-name" class="text-input" type="text" maxlength="20" placeholder="예: 지우" />
+        </div>
+
+        <div class="stack-sm">
+          <button id="btn-start" class="btn btn-primary" type="button">20문항 검사 시작하기 (약 3분)</button>
+          <button id="btn-last-result" class="btn btn-secondary" type="button" style="display:none;">지난 결과 다시 보기</button>
+        </div>
+
+        <p class="disclaimer">
+          총 20문항 (애착 12문항 + 대화 습관 8문항).<br>
+          이 검사는 의료·임상 진단이 아닌 자기이해와 대화 연습을 위한 참고용 체크리스트예요.
+        </p>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="screen-quiz" class="screen stack">
+      <div class="card">
+        <div class="quiz-top">
+          <span id="part-pill" class="part-pill">1부 · 애착유형</span>
+          <span id="progress-text" class="progress-text">1 / 20</span>
+        </div>
+        <div class="progress-track">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+
+        <div id="q-number" class="q-number">Q1</div>
+        <p id="q-text" class="q-text"></p>
+
+        <div id="options-wrap" class="options"></div>
+
+        <div class="btn-row" style="margin-top:20px;">
+          <button id="btn-prev" class="btn btn-secondary" type="button">이전</button>
+          <button id="btn-home" class="btn btn-ghost" type="button">처음으로</button>
+        </div>
+      </div>
+      <p class="disclaimer">정답은 없어요. 요즘 가까운 사람(연인·배우자·가족)과의 모습을 떠올리며 가장 먼저 떠오른 쪽을 눌러 주세요.</p>
+    </section>
+
+    <!-- RESULT -->
+    <section id="screen-result" class="screen stack">
+      <div class="card result-head">
+        <div id="result-badge" class="type-badge">안정형</div>
+        <h2 id="result-type" class="result-type">안정형</h2>
+        <p id="result-oneliner" class="result-oneliner"></p>
+        <p id="result-meta" class="disclaimer" style="margin-top:10px;"></p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3 class="section-title">나의 애착 좌표 지도</h3>
+          <div class="quadrant-wrap">
+            <svg id="quadrant-svg" viewBox="0 0 300 300" aria-label="애착유형 4사분면 좌표">
+              <!-- quadrants -->
+              <rect x="30" y="30" width="120" height="120" rx="12" fill="#E9EFEA" />
+              <rect x="150" y="30" width="120" height="120" rx="12" fill="#F2EBF2" />
+              <rect x="30" y="150" width="120" height="120" rx="12" fill="#EBF3F1" />
+              <rect x="150" y="150" width="120" height="120" rx="12" fill="#F8ECE8" />
+              <!-- axes -->
+              <line x1="150" y1="24" x2="150" y2="276" stroke="#9C8F82" stroke-width="1.5" stroke-dasharray="4 4" />
+              <line x1="24" y1="150" x2="276" y2="150" stroke="#9C8F82" stroke-width="1.5" stroke-dasharray="4 4" />
+              <!-- quadrant labels -->
+              <text x="90" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="#4A5D52">거부회피형</text>
+              <text x="90" y="82" text-anchor="middle" font-size="10" fill="#6A5F55">불안 낮음 · 회피 높음</text>
+              <text x="210" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="#6C4E6F">공포회피형</text>
+              <text x="210" y="82" text-anchor="middle" font-size="10" fill="#6A5F55">불안 높음 · 회피 높음</text>
+              <text x="90" y="226" text-anchor="middle" font-size="13" font-weight="700" fill="#3F7366">안정형</text>
+              <text x="90" y="244" text-anchor="middle" font-size="10" fill="#6A5F55">불안 낮음 · 회피 낮음</text>
+              <text x="210" y="226" text-anchor="middle" font-size="13" font-weight="700" fill="#C85A3F">불안·몰입형</text>
+              <text x="210" y="244" text-anchor="middle" font-size="10" fill="#6A5F55">불안 높음 · 회피 낮음</text>
+              <!-- axis names -->
+              <text x="150" y="16" text-anchor="middle" font-size="11" font-weight="700" fill="#6A5F55">회피 높음 ▲</text>
+              <text x="150" y="294" text-anchor="middle" font-size="11" font-weight="700" fill="#6A5F55">▼ 회피 낮음</text>
+              <text x="16" y="154" text-anchor="middle" font-size="10" font-weight="700" fill="#6A5F55" transform="rotate(-90 16 154)">불안 낮음</text>
+              <text x="286" y="154" text-anchor="middle" font-size="10" font-weight="700" fill="#6A5F55" transform="rotate(90 286 154)">불안 높음</text>
+              <!-- pin -->
+              <circle id="pin-halo" cx="150" cy="150" r="14" fill="#C85A3F" opacity="0.22" />
+              <circle id="pin-dot" cx="150" cy="150" r="8" fill="#C85A3F" stroke="#FFFDF9" stroke-width="3" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="card stack">
+          <h3 class="section-title">점수 요약</h3>
+          <div class="bar-row">
+            <div class="bar-label"><span>불안 축 (거절·멀어짐 민감도)</span><span id="anx-val">0 / 30</span></div>
+            <div class="bar-track"><div id="anx-bar" class="bar-fill" style="background:var(--accent);"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label"><span>회피 축 (친밀감·의존 거리두기)</span><span id="avd-val">0 / 30</span></div>
+            <div class="bar-track"><div id="avd-bar" class="bar-fill" style="background:var(--sage);"></div></div>
+          </div>
+          <p id="type-desc" style="margin:4px 0 0; color:var(--muted); font-size:15px;"></p>
+        </div>
+      </div>
+
+      <div class="card stack">
+        <h3 class="section-title">다툴 때 나오는 대화 습관 4신호</h3>
+        <p style="margin:-6px 0 4px; font-size:14px; color:var(--muted);">점수가 높을수록 갈등 때 자동으로 튀어나오기 쉬운 반응이에요.</p>
+        <div id="comm-bars" class="stack-sm"></div>
+        <div id="comm-script" class="script-box"></div>
+      </div>
+
+      <div class="card stack-sm">
+        <h3 class="section-title">오늘 나에게 건네는 한 가지 연습</h3>
+        <p id="type-tip" style="margin:0; font-size:16px;"></p>
+      </div>
+
+      <div class="card stack-sm">
+        <h3 class="section-title">공유용 결과 요약</h3>
+        <textarea id="share-text" class="text-input" readonly rows="5" style="font-size:14px; line-height:1.5; resize:vertical; -webkit-user-select:text; user-select:text;"></textarea>
+        <div class="btn-row">
+          <button id="btn-select-text" class="btn btn-primary" type="button">요약 전체 선택</button>
+          <button id="btn-save-img" class="btn btn-secondary" type="button">결과 카드 저장</button>
+        </div>
+        <button id="btn-retry" class="btn btn-ghost" type="button">처음부터 다시 풀기</button>
+      </div>
+
+      <div id="history-card" class="card stack-sm" style="display:none;">
+        <h3 class="section-title">최근 검사 기록</h3>
+        <ul id="history-list" class="history-list"></ul>
+      </div>
+
+      <div id="cta-workbook" class="card stack-sm cta-box">
+        <p class="cta-kicker">3분 검사로 내 유형을 알았다면, 이제 7일 연습</p>
+        <h3 class="cta-title">📘 내 유형 맞춤 7일 대화 처방 PDF 워크북 (20쪽)</h3>
+        <ul class="cta-list">
+          <li>애착유형 4가지 심층 해설과 내 유형의 다툼 패턴</li>
+          <li>갈등 4대 신호를 ‘나-전달법’ 대체 화법으로 바꾸는 카드</li>
+          <li>Day 1~7 워크시트 · 한 달 뒤 재점검 체크</li>
+        </ul>
+        <a class="btn btn-primary" href="https://prettysorry.gumroad.com/l/attachment-style-conversation-habits-workbook-ko" target="_blank" rel="noopener">검로드에서 바로 받기 ($9.99)</a>
+        <a class="btn btn-secondary" href="https://www.etsy.com/listing/4652224389/korean-printable-workbook-attachment" target="_blank" rel="noopener">엣시 KDailyKorean ($9.99)</a>
+        <p class="cta-note">크몽(12,000원) 버전은 심사 완료 후 이곳에 바로 추가됩니다.</p>
+        <p class="cta-note">본 검사는 의학적·심리학적 진단이 아닌 자기이해용 체크리스트입니다.</p>
+      </div>
+
+      <p class="disclaimer">
+        애착은 타고난 운명이 아니라 지금의 반응 습관이에요.<br>
+        내 패턴을 알아차리는 순간부터 관계는 충분히 달라질 수 있어요.
+      </p>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const QUESTIONS = [
+        // Part 1: Attachment (12 items — 6 anxiety, 6 avoidance)
+        { part: 1, axis: "anx", text: "가까운 사람의 연락이 몇 시간 늦어지면, 혹시 내가 실수했나 마음이 불안해진다." },
+        { part: 1, axis: "avd", text: "상대가 내 속마음을 깊이 물어보면, 가깝고 좋기보다 부담스럽고 피하고 싶다." },
+        { part: 1, axis: "anx", text: "상대 표정이나 말투가 조금만 달라져도 ‘나를 싫어하나?’ 먼저 걱정된다." },
+        { part: 1, axis: "avd", text: "힘든 일이 있어도 누군가에게 기대기보다 혼자 조용히 해결하는 게 편하다." },
+        { part: 1, axis: "anx", text: "사랑하거나 아끼는 마음을 자주 확인받지 못하면 마음이 허전하고 초조하다." },
+        { part: 1, axis: "avd", text: "누군가와 너무 가까워지면 내 공간과 자유가 사라질 것 같아 거리를 둔다." },
+        { part: 1, axis: "anx", text: "다투고 나면 해결될 때까지 다른 일에 집중하기가 어렵고 계속 머릿속에 맴돈다." },
+        { part: 1, axis: "avd", text: "감정이 격해지는 대화는 피하고 싶어서 그냥 자리를 뜨거나 말을 줄인다." },
+        { part: 1, axis: "anx", text: "내가 먼저 연락하고 신경 쓰는 만큼 상대가 안 해 주면 크게 서운해진다." },
+        { part: 1, axis: "avd", text: "상대에게 내 약점이나 서운함을 솔직히 말하면 오히려 손해 볼 것 같다." },
+        { part: 1, axis: "anx", text: "관계가 끝날지도 모른다는 생각이 들면 평소보다 더 매달리거나 눈치를 본다." },
+        { part: 1, axis: "avd", text: "솔직히 누구와 함께 있을 때보다 혼자 있을 때 마음이 가장 편하다." },
+
+        // Part 2: Conflict communication habits (8 items — 2 each)
+        { part: 2, axis: "crit", text: "서운할 때 ‘이번 일’보다 “넌 원래 그래”, “맨날 그래”처럼 성격을 탓하게 된다." },
+        { part: 2, axis: "def", text: "상대가 아쉬움을 말하면 “너도 그렇잖아”, “내 탓만 해?” 하며 먼저 나를 지킨다." },
+        { part: 2, axis: "cont", text: "화가 쌓이면 한숨·비꼬기·무시처럼 상대를 낮춰 보는 말이나 표정이 튀어나온다." },
+        { part: 2, axis: "stone", text: "대화가 길어지면 아예 “됐어, 말 안 해” 하고 입을 닫거나 벽을 쌓는다." },
+        { part: 2, axis: "crit", text: "잘한 일보다 아쉬운 점이나 실수가 더 먼저 눈에 띄고 입 밖으로 나온다." },
+        { part: 2, axis: "def", text: "미안하다고 말하기 전에 내 상황과 변명을 길게 설명하게 된다." },
+        { part: 2, axis: "cont", text: "속으로 “이 사람은 정말 답이 없다” 같은 냉소적인 생각이 자주 든다." },
+        { part: 2, axis: "stone", text: "갈등이 생기면 나중에 다시 얘기하자고 정하지 못한 채 침묵이 오래간다." }
+      ];
+
+      const LABELS = [
+        { score: 1, label: "전혀 아니다" },
+        { score: 2, label: "아닌 편이다" },
+        { score: 3, label: "보통이다" },
+        { score: 4, label: "그런 편이다" },
+        { score: 5, label: "매우 그렇다" }
+      ];
+
+      const TYPES = {
+        secure: {
+          name: "안정형",
+          color: "#3F7366",
+          oneliner: "나도 괜찮고, 너도 괜찮은 마음의 균형가",
+          desc: "거절에 지나치게 흔들리지 않고, 가까움도 숨 막혀하지 않는 편이에요. 서운한 점이 있어도 ‘상대가 바빴겠지’ 한 번 더 해석할 여유가 있어요.",
+          tip: "이미 좋은 바탕을 갖고 계세요! 상대가 불안하거나 회피할 때 “난 네 옆에 있어. 준비되면 말해 줘” 한 마디만 건네도 관계가 훨씬 단단해져요."
+        },
+        anxious: {
+          name: "불안·몰입형",
+          color: "#C85A3F",
+          oneliner: "마음이 깊은 만큼 확인이 필요한 사랑꾼",
+          desc: "상대의 작은 변화에도 안테나가 바로 켜져요. 멀어질까 봐 걱정하는 마음이 커서 연락과 표현을 자주 확인하고 싶어져요.",
+          tip: "상대 반응이 늦을 때 ‘나를 싫어하나?’ 대신 **사실 한 줄**만 적어 보세요. (“지금 2시간째 답이 없다. 회의 중일 수도 있다.”) 확인하고 싶을 땐 추측 대신 “오늘 많이 바빴어? 목소리 들으면 마음 놓일 것 같아”로 바꿔 보세요."
+        },
+        avoidant: {
+          name: "거부회피형",
+          color: "#4A5D52",
+          oneliner: "혼자만의 안전지대가 꼭 필요한 독립가",
+          desc: "스스로 해내는 힘이 강하고 갈등의 소모전을 싫어해요. 상대가 감정적으로 가까이 오면 부담이 올라와 자연스럽게 거리를 두고 싶어져요.",
+          tip: "말없이 사라지는 대신 **‘돌아올 시간’을 먼저 알려 주세요.** “지금은 머리를 좀 식히고 싶어. 오늘 밤 9시에 다시 얘기하자.” 이 한 문장만 있어도 상대의 불안이 절반 이상 줄어요."
+        },
+        fearful: {
+          name: "공포회피형",
+          color: "#6C4E6F",
+          oneliner: "누구보다 따뜻함이 그립지만, 다칠까 봐 조심스러운 사람",
+          desc: "가까워지고 싶은 마음과 상처받을까 봐 물러나는 마음이 동시에 크게 작동해요. 그래서 붙었다가 떨어지기를 반복하며 혼자 지치기 쉬워요.",
+          tip: "한 번에 다 열지 않아도 괜찮아요. 감정이 복잡할 땐 결론을 내리지 말고 “나도 가까이 있고 싶은데, 갑자기 겁이 나서 그래”처럼 **지금 내 속도**만 작게 말해 보세요."
+        }
+      };
+
+      const COMM_INFO = {
+        crit: {
+          name: "비난 (성격 탓)",
+          color: "#C85A3F",
+          avoid: "“넌 왜 맨날 이래?”",
+          say: "“어제 약속한 연락이 늦어서 내가 좀 서운했어. 다음엔 미리 한 줄만 알려 주면 좋겠어.”"
+        },
+        def: {
+          name: "방어 (되받아치기·변명)",
+          color: "#B8791E",
+          avoid: "“나만 그래? 너도 지난번에 그랬잖아!”",
+          say: "“내 입장도 있지만, 네가 그렇게 느꼈을 건 이해해. 내 쪽에서 놓친 부분을 먼저 들어 볼게.”"
+        },
+        cont: {
+          name: "경멸 (비꼬기·무시)",
+          color: "#B5473A",
+          avoid: "한숨 쉬며 “됐다, 네가 뭘 알겠어.”",
+          say: "“지금 내가 많이 화가 나서 말투가 거칠어질 것 같아. 15분만 쉬었다가 제대로 말할게.”"
+        },
+        stone: {
+          name: "담쌓기 (침묵·차단)",
+          color: "#6C4E6F",
+          avoid: "말없이 자리를 뜨거나 며칠 동안 입 닫기",
+          say: "“무시하려는 게 아니라 생각이 정리 안 돼서 그래. 내일 아침에 꼭 다시 이야기하자.”"
+        }
+      };
+
+      const KEY_NAME = "attach_v1_name";
+      const KEY_LAST = "attach_v1_last";
+      const KEY_HISTORY = "attach_v1_history";
+
+      let answers = new Array(QUESTIONS.length).fill(0);
+      let idx = 0;
+
+      const $ = (id) => document.getElementById(id);
+      const screens = {
+        intro: $("screen-intro"),
+        quiz: $("screen-quiz"),
+        result: $("screen-result")
+      };
+
+      function show(name) {
+        Object.keys(screens).forEach((k) => {
+          screens[k].classList.toggle("active", k === name);
+        });
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function toast(msg) {
+        const el = $("toast");
+        el.textContent = msg;
+        el.classList.add("show");
+        clearTimeout(toast._t);
+        toast._t = setTimeout(() => el.classList.remove("show"), 2000);
+      }
+
+      function loadSaved() {
+        try {
+          const nm = localStorage.getItem(KEY_NAME);
+          if (nm) $("user-name").value = nm;
+          const last = localStorage.getItem(KEY_LAST);
+          if (last) $("btn-last-result").style.display = "inline-flex";
+        } catch (e) {}
+      }
+
+      function renderQuestion() {
+        const q = QUESTIONS[idx];
+        const pct = ((idx + 1) / QUESTIONS.length) * 100;
+        $("part-pill").textContent = q.part === 1 ? "1부 · 애착유형" : "2부 · 대화 습관";
+        $("progress-text").textContent = `${idx + 1} / ${QUESTIONS.length}`;
+        $("progress-fill").style.width = `${pct}%`;
+        $("q-number").textContent = `Q${idx + 1}`;
+        $("q-text").textContent = q.text;
+        $("btn-prev").disabled = idx === 0;
+        $("btn-prev").style.opacity = idx === 0 ? "0.45" : "1";
+
+        const wrap = $("options-wrap");
+        wrap.innerHTML = "";
+        LABELS.forEach((opt) => {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.className = "opt-btn" + (answers[idx] === opt.score ? " selected" : "");
+          b.innerHTML = `<span>${opt.label}</span><span class="opt-score">${opt.score}</span>`;
+          b.addEventListener("click", () => {
+            answers[idx] = opt.score;
+            Array.from(wrap.children).forEach((el) => el.classList.remove("selected"));
+            b.classList.add("selected");
+            setTimeout(() => {
+              if (idx < QUESTIONS.length - 1) {
+                idx++;
+                renderQuestion();
+              } else {
+                finishQuiz();
+              }
+            }, 130);
+          });
+          wrap.appendChild(b);
+        });
+      }
+
+      function computeResult() {
+        let anx = 0, avd = 0, crit = 0, def = 0, cont = 0, stone = 0;
+        QUESTIONS.forEach((q, i) => {
+          const v = answers[i] || 3;
+          if (q.axis === "anx") anx += v;
+          else if (q.axis === "avd") avd += v;
+          else if (q.axis === "crit") crit += v;
+          else if (q.axis === "def") def += v;
+          else if (q.axis === "cont") cont += v;
+          else if (q.axis === "stone") stone += v;
+        });
+
+        const highAnx = anx >= 18;
+        const highAvd = avd >= 18;
+        let typeKey = "secure";
+        if (highAnx && highAvd) typeKey = "fearful";
+        else if (highAnx && !highAvd) typeKey = "anxious";
+        else if (!highAnx && highAvd) typeKey = "avoidant";
+
+        const name = ($("user-name").value || "").trim();
+        const now = new Date();
+        const dateStr = `${now.getFullYear()}.${String(now.getMonth() + 1).padStart(2, "0")}.${String(now.getDate()).padStart(2, "0")}`;
+
+        return {
+          name,
+          date: dateStr,
+          typeKey,
+          anx,
+          avd,
+          comm: { crit, def, cont, stone }
+        };
+      }
+
+      function finishQuiz() {
+        const res = computeResult();
+        try {
+          if (res.name) localStorage.setItem(KEY_NAME, res.name);
+          localStorage.setItem(KEY_LAST, JSON.stringify(res));
+          let hist = [];
+          try { hist = JSON.parse(localStorage.getItem(KEY_HISTORY) || "[]"); } catch (e) {}
+          hist.unshift({ date: res.date, typeKey: res.typeKey, anx: res.anx, avd: res.avd, name: res.name });
+          hist = hist.slice(0, 6);
+          localStorage.setItem(KEY_HISTORY, JSON.stringify(hist));
+        } catch (e) {}
+        renderResult(res);
+        show("result");
+      }
+
+      function renderResult(res) {
+        const t = TYPES[res.typeKey];
+        $("result-badge").textContent = t.name;
+        $("result-badge").style.background = t.color;
+        $("result-type").textContent = res.name ? `${res.name} 님은 「${t.name}」` : t.name;
+        $("result-oneliner").textContent = t.oneliner;
+        $("result-meta").textContent = `검사일 ${res.date} · 불안 ${res.anx}/30 · 회피 ${res.avd}/30`;
+
+        // Quadrant pin (range 6..30 -> map to 42..258)
+        const px = 30 + ((res.anx - 6) / 24) * 240;
+        const py = 270 - ((res.avd - 6) / 24) * 240;
+        $("pin-halo").setAttribute("cx", px.toFixed(1));
+        $("pin-halo").setAttribute("cy", py.toFixed(1));
+        $("pin-halo").setAttribute("fill", t.color);
+        $("pin-dot").setAttribute("cx", px.toFixed(1));
+        $("pin-dot").setAttribute("cy", py.toFixed(1));
+        $("pin-dot").setAttribute("fill", t.color);
+
+        $("anx-val").textContent = `${res.anx} / 30`;
+        $("avd-val").textContent = `${res.avd} / 30`;
+        $("anx-bar").style.width = `${Math.round((res.anx / 30) * 100)}%`;
+        $("avd-bar").style.width = `${Math.round((res.avd / 30) * 100)}%`;
+        $("type-desc").textContent = t.desc;
+        $("type-tip").textContent = t.tip;
+
+        // Comm bars
+        const entries = Object.keys(res.comm).map((k) => ({ key: k, score: res.comm[k] }));
+        entries.sort((a, b) => b.score - a.score);
+        const barsEl = $("comm-bars");
+        barsEl.innerHTML = "";
+        entries.forEach((e) => {
+          const info = COMM_INFO[e.key];
+          const row = document.createElement("div");
+          row.className = "bar-row";
+          row.innerHTML = `
+            <div class="bar-label">
+              <span>${info.name}</span>
+              <span>${e.score} / 10</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill" style="width:${e.score * 10}%; background:${info.color};"></div>
+            </div>
+          `;
+          barsEl.appendChild(row);
+        });
+
+        const top = entries[0];
+        const topInfo = COMM_INFO[top.key];
+        $("comm-script").innerHTML = `
+          <div style="font-weight:700; margin-bottom:6px;">가장 먼저 챙길 1순위 · ${topInfo.name}</div>
+          <p class="avoid">피하고 싶은 말: ${topInfo.avoid}</p>
+          <p class="say">바꿔 말하기: ${topInfo.say}</p>
+        `;
+
+        // History
+        try {
+          const hist = JSON.parse(localStorage.getItem(KEY_HISTORY) || "[]");
+          if (hist.length > 0) {
+            $("history-card").style.display = "block";
+            const ul = $("history-list");
+            ul.innerHTML = "";
+            hist.forEach((h) => {
+              const li = document.createElement("li");
+              li.className = "history-item";
+              const tn = TYPES[h.typeKey]?.name || h.typeKey;
+              li.innerHTML = `<strong>${tn}${h.name ? ` · ${h.name}` : ""}</strong><span>${h.date} · 불안 ${h.anx} / 회피 ${h.avd}</span>`;
+              ul.appendChild(li);
+            });
+          }
+        } catch (e) {}
+
+        // Save for share/image
+        window._currentRes = res;
+        $("share-text").value = buildShareText(res);
+      }
+
+      function buildShareText(res) {
+        const t = TYPES[res.typeKey];
+        const entries = Object.keys(res.comm).map((k) => ({ key: k, score: res.comm[k] })).sort((a, b) => b.score - a.score);
+        const top = COMM_INFO[entries[0].key];
+        return [
+          `[애착유형 & 대화 습관 3분 자가진단]`,
+          `${res.name ? res.name + " 님의 결과" : "나의 결과"} (${res.date})`,
+          `• 애착유형: ${t.name} — ${t.oneliner}`,
+          `• 점수: 불안 ${res.anx}/30 · 회피 ${res.avd}/30`,
+          `• 먼저 챙길 대화 습관: ${top.name} (${entries[0].score}/10)`,
+          `• 바꿔 말하기: ${top.say}`,
+          `※ 의료 진단이 아닌 자기이해 참고용 체크리스트입니다.`,
+          `• 무료 검사: https://sorrypretty-netizen.github.io/attachment-style-test/`
+        ].join("\n");
+      }
+
+      function downloadCard(res) {
+        const t = TYPES[res.typeKey];
+        const entries = Object.keys(res.comm).map((k) => ({ key: k, score: res.comm[k] })).sort((a, b) => b.score - a.score);
+        const top = COMM_INFO[entries[0].key];
+
+        const canvas = document.createElement("canvas");
+        canvas.width = 1080;
+        canvas.height = 1350;
+        const ctx = canvas.getContext("2d");
+
+        ctx.fillStyle = "#F6F0E8";
+        ctx.fillRect(0, 0, 1080, 1350);
+
+        ctx.fillStyle = "#FFFDF9";
+        roundRect(ctx, 72, 84, 936, 1182, 42);
+        ctx.fill();
+        ctx.strokeStyle = "#E2D7C8";
+        ctx.lineWidth = 3;
+        ctx.stroke();
+
+        ctx.fillStyle = t.color;
+        roundRect(ctx, 410, 172, 260, 66, 33);
+        ctx.fill();
+        ctx.fillStyle = "#FFFDF9";
+        ctx.font = "700 32px Pretendard, sans-serif";
+        ctx.textAlign = "center";
+        ctx.fillText(t.name, 540, 217);
+
+        ctx.fillStyle = "#241F1A";
+        ctx.font = "700 66px Hahmlet, Pretendard, serif";
+        ctx.fillText(res.name ? `${res.name} 님의 결과` : "애착유형 결과 카드", 540, 340);
+
+        ctx.fillStyle = "#6A5F55";
+        ctx.font = "500 32px Pretendard, sans-serif";
+        ctx.fillText(t.oneliner, 540, 412);
+
+        // Mini quadrant
+        const qx = 340, qy = 480, qs = 400;
+        ctx.fillStyle = "#E9EFEA"; ctx.fillRect(qx, qy, 200, 200);
+        ctx.fillStyle = "#F2EBF2"; ctx.fillRect(qx + 200, qy, 200, 200);
+        ctx.fillStyle = "#EBF3F1"; ctx.fillRect(qx, qy + 200, 200, 200);
+        ctx.fillStyle = "#F8ECE8"; ctx.fillRect(qx + 200, qy + 200, 200, 200);
+        ctx.strokeStyle = "#9C8F82"; ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.moveTo(qx + 200, qy); ctx.lineTo(qx + 200, qy + qs); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(qx, qy + 200); ctx.lineTo(qx + qs, qy + 200); ctx.stroke();
+
+        ctx.fillStyle = "#4A5D52"; ctx.font = "700 22px Pretendard, sans-serif";
+        ctx.fillText("거부회피형", qx + 100, qy + 42);
+        ctx.fillStyle = "#6C4E6F";
+        ctx.fillText("공포회피형", qx + 300, qy + 42);
+        ctx.fillStyle = "#3F7366";
+        ctx.fillText("안정형", qx + 100, qy + 372);
+        ctx.fillStyle = "#C85A3F";
+        ctx.fillText("불안·몰입형", qx + 300, qy + 372);
+
+        const px = qx + ((res.anx - 6) / 24) * qs;
+        const py = qy + qs - ((res.avd - 6) / 24) * qs;
+        ctx.fillStyle = t.color;
+        ctx.globalAlpha = 0.24;
+        ctx.beginPath(); ctx.arc(px, py, 24, 0, Math.PI * 2); ctx.fill();
+        ctx.globalAlpha = 1;
+        ctx.beginPath(); ctx.arc(px, py, 12, 0, Math.PI * 2); ctx.fill();
+        ctx.strokeStyle = "#FFFDF9"; ctx.lineWidth = 4; ctx.stroke();
+
+        ctx.fillStyle = "#241F1A";
+        ctx.font = "700 32px Pretendard, sans-serif";
+        ctx.fillText(`불안 ${res.anx}/30  ·  회피 ${res.avd}/30`, 540, 955);
+
+        ctx.fillStyle = "#EFE7DC";
+        roundRect(ctx, 132, 1006, 816, 152, 24);
+        ctx.fill();
+        ctx.fillStyle = "#241F1A";
+        ctx.font = "700 28px Pretendard, sans-serif";
+        ctx.fillText(`먼저 챙길 대화 습관 · ${top.name} (${entries[0].score}/10)`, 540, 1068);
+        ctx.fillStyle = "#6A5F55";
+        ctx.font = "500 24px Pretendard, sans-serif";
+        ctx.fillText(`검사일 ${res.date} · 자기이해 참고용 체크리스트`, 540, 1118);
+        ctx.fillStyle = "#C85A3F";
+        ctx.font = "700 22px Pretendard, sans-serif";
+        ctx.fillText("무료 검사 · sorrypretty-netizen.github.io/attachment-style-test", 540, 1176);
+
+        canvas.toBlob((blob) => {
+          if (!blob) return;
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = url;
+          a.download = `attachment-result-${res.typeKey}.png`;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(url), 4000);
+          toast("결과 카드를 저장했어요!");
+        }, "image/png");
+      }
+
+      function roundRect(ctx, x, y, w, h, r) {
+        ctx.beginPath();
+        ctx.moveTo(x + r, y);
+        ctx.arcTo(x + w, y, x + w, y + h, r);
+        ctx.arcTo(x + w, y + h, x, y + h, r);
+        ctx.arcTo(x, y + h, x, y, r);
+        ctx.arcTo(x, y, x + w, y, r);
+        ctx.closePath();
+      }
+
+      // Wire buttons
+      $("btn-start").addEventListener("click", () => {
+        answers = new Array(QUESTIONS.length).fill(0);
+        idx = 0;
+        const nm = ($("user-name").value || "").trim();
+        try { if (nm) localStorage.setItem(KEY_NAME, nm); } catch (e) {}
+        renderQuestion();
+        show("quiz");
+      });
+
+      $("btn-last-result").addEventListener("click", () => {
+        try {
+          const raw = localStorage.getItem(KEY_LAST);
+          if (raw) {
+            renderResult(JSON.parse(raw));
+            show("result");
+          }
+        } catch (e) {}
+      });
+
+      $("btn-prev").addEventListener("click", () => {
+        if (idx > 0) {
+          idx--;
+          renderQuestion();
+        }
+      });
+
+      $("btn-home").addEventListener("click", () => show("intro"));
+      $("btn-retry").addEventListener("click", () => {
+        answers = new Array(QUESTIONS.length).fill(0);
+        idx = 0;
+        renderQuestion();
+        show("quiz");
+      });
+
+      $("btn-select-text").addEventListener("click", () => {
+        const el = $("share-text");
+        el.focus();
+        el.select();
+        try { el.setSelectionRange(0, el.value.length); } catch (e) {}
+        toast("길게 눌러서 복사해 주세요!");
+      });
+
+      $("btn-save-img").addEventListener("click", () => {
+        if (window._currentRes) downloadCard(window._currentRes);
+      });
+
+      loadSaved();
+    })();
+  </script>
+</body>
+</html>
